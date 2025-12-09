@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/app/src/main/java/com/samrudha/handdetector/HandDetectionResult.kt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/app/src/main/java/com/samrudha/handdetector/HandDetectionResult.kt" />
+              <option name="originalContent" value="package com.samrudha.handdetector&#10;&#10;data class HandDetectionResult(&#10;    val landmarks: List&lt;List&lt;com.google.mediapipe.tasks.components.containers.NormalizedLandmark&gt;&gt; = emptyList(),&#10;    val imageWidth: Int = 0,&#10;    val imageHeight: Int = 0&#10;)" />
+              <option name="updatedContent" value="package com.samrudha.handdetector&#10;&#10;data class HandDetectionResult(&#10;    val landmarks: List&lt;List&lt;com.google.mediapipe.tasks.components.containers.NormalizedLandmark&gt;&gt; = emptyList(),&#10;    val imageWidth: Int = 0,&#10;    val imageHeight: Int = 0,&#10;    val isFrontCamera: Boolean = false&#10;)" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
